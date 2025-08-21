@@ -1,5 +1,5 @@
 Welcome to the Muhammad-Umair-Javeed wiki!
-# My is Umair 
+# My name is  Muhammad Umair Javeed
 
 About Me
 I am passionate about cybersecurity. I’m building my career around ethical hacking, networking, scripting, and web development. Persistent, self-motivated, and always eager to learn and grow.
